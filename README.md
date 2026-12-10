@@ -28,6 +28,8 @@ Phase II (Codename: *Observant Hawk*) marks the transition from static gesture r
 
 By analyzing sequences of movement rather than isolated frames, the system provides a more natural and accurate communication bridge.
 
+>Change model to this [KSL-Recognition](https://github.com/Phal-Sovandy/ksl-recognition.git) for better inference, also need to change the pipeline input shape to fit the new model. You can do pull request, If u make it work, I just don't have time to do it.
+
 ---
 
 ## Key Highlights
